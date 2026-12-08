@@ -55,7 +55,7 @@ jobs:
       # optional OIDC_CLIENT_SECRETS_JSON, optional OIDC_ADMIN_API_TOKEN).
       # See docs/DEVELOPMENT.md.
       - name: Load secrets from 1Password
-        uses: 1password/load-secrets-action@70062d7a876d3eb6334754fa26efd2fbd90c32f2 # v5.0.1
+        uses: 1password/load-secrets-action@55bb48c218ea7595f76ba4566718d9d09d9ab9c8 # v5.0.2
         with:
           export-env: "true"
         env:
